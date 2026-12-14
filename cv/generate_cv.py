@@ -351,6 +351,10 @@ def side_column() -> list:
     # --- DISTINCTIONS ---
     side.append(section_title("Distinctions", SIDE_W, side=True))
     side.append(Paragraph(
+        "<b>2025</b> — Félicitations et encouragement de la CS Parakou 2.",
+        STYLES["side_item"],
+    ))
+    side.append(Paragraph(
         "<b>2011</b> — Félicitations et encouragement de la Mairie de Malanville.",
         STYLES["side_item"],
     ))
