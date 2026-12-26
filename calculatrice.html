@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Calculatrice en JavaScript : souris, clavier et historique des calculs." />
+  <title>Calculatrice — Mon premier projet public</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧮</text></svg>" />
+</head>
+<body>
+  <header class="header">
+    <nav class="nav container" aria-label="Navigation principale">
+      <a href="index.html" class="logo">🚀 McCasfr<span>.</span></a>
+      <ul class="nav-links" style="display:flex;">
+        <li><a href="index.html#projets">← Tous les projets</a></li>
+        <li><button class="theme-toggle" id="themeToggle" aria-label="Basculer entre le mode clair et le mode sombre">🌙</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container app-page">
+    <div class="app-header">
+      <h1>🧮 Calculatrice</h1>
+      <p>Cliquez sur les touches ou utilisez votre clavier (chiffres, + − × ÷, Entrée, Échap, Retour).</p>
+    </div>
+
+    <div class="calculator" role="application" aria-label="Calculatrice">
+      <div class="calc-screen">
+        <div class="calc-history" id="calcHistory"></div>
+        <div class="calc-display" id="calcDisplay">0</div>
+      </div>
+      <div class="calc-keys" id="calcKeys">
+        <button class="calc-key danger" data-action="clear">C</button>
+        <button class="calc-key" data-action="backspace">⌫</button>
+        <button class="calc-key operator" data-action="percent">%</button>
+        <button class="calc-key operator" data-value="/">÷</button>
+
+        <button class="calc-key" data-value="7">7</button>
+        <button class="calc-key" data-value="8">8</button>
+        <button class="calc-key" data-value="9">9</button>
+        <button class="calc-key operator" data-value="*">×</button>
+
+        <button class="calc-key" data-value="4">4</button>
+        <button class="calc-key" data-value="5">5</button>
+        <button class="calc-key" data-value="6">6</button>
+        <button class="calc-key operator" data-value="-">−</button>
+
+        <button class="calc-key" data-value="1">1</button>
+        <button class="calc-key" data-value="2">2</button>
+        <button class="calc-key" data-value="3">3</button>
+        <button class="calc-key operator" data-value="+">+</button>
+
+        <button class="calc-key" data-value="0">0</button>
+        <button class="calc-key" data-value=".">.</button>
+        <button class="calc-key equals" data-action="equals">=</button>
+      </div>
+    </div>
+
+    <div class="calc-log">
+      <h2>Historique des calculs</h2>
+      <ul id="calcLog">
+        <li>Aucun calcul pour le moment.</li>
+      </ul>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="annee"></span> McCasfr — Mon premier projet public.</p>
+      <a href="index.html">Retour à l'accueil</a>
+    </div>
+  </footer>
+
+  <script src="calculatrice.js"></script>
+</body>
+</html>
