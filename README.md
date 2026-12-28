@@ -49,7 +49,7 @@ mon-premier-projet-public/
 
 ## 🎨 Personnaliser le site
 
-1. **Changer le nom** : remplacez « McCasfr » dans les fichiers `.html`.
+1. **Changer le nom** : remplacez « InnovAction » dans les fichiers `.html`.
 2. **Changer les couleurs** : modifiez les variables en haut de `style.css` (`--accent`, `--accent-2`, `--bg`, etc.).
 3. **Adapter les textes** : sections « À propos », « Compétences » et « Parcours » dans `index.html`.
 4. **Ajouter un projet** : copiez un bloc `.project-card` dans `index.html` et créez sa page.
