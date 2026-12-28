@@ -36,8 +36,8 @@ navLinks.querySelectorAll("a").forEach((lien) =>
 const phrases = [
   "des sites web modernes",
   "des mini-applications utiles",
-  "mon portfolio en ligne",
-  "mes compétences, pas à pas",
+  "des solutions numériques sur mesure",
+  "des projets innovants, pas à pas",
 ];
 const typedText = document.getElementById("typedText");
 let phraseIndex = 0, charIndex = 0, efface = false;
