@@ -31,7 +31,7 @@ if (localStorage.getItem(CLE_STOCKAGE) === null) {
   taches = [
     { id: Date.now(), texte: "Découvrir ce premier projet public", faite: true },
     { id: Date.now() + 1, texte: "Essayer la calculatrice", faite: false },
-    { id: Date.now() + 2, texte: "Ajouter ma propre tâche ci-dessus", faite: false },
+    { id: Date.now() + 2, texte: "Ajouter votre première tâche ci-dessus", faite: false },
   ];
 }
 

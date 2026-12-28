@@ -1,7 +1,7 @@
-# 🚀 Mon premier projet public
+# 🚀 InnovAction — Notre premier projet public
 
-Bienvenue sur mon premier dépôt GitHub public !  
-C'est un **site portfolio en HTML, CSS et JavaScript** (sans aucune librairie externe) qui contient deux mini-applications interactives. Il me sert à apprendre le développement web et à partager mes progrès.
+Bienvenue sur notre premier dépôt GitHub public !  
+C'est le **site vitrine d'InnovAction, développé en HTML, CSS et JavaScript** (sans aucune librairie externe), qui contient deux mini-applications interactives. Il nous sert à développer nos compétences en développement web et à partager nos progrès.
 
 ## 🌐 Voir le site
 

@@ -1,5 +1,5 @@
 /* ============================================================
-   Mon premier projet public — JavaScript de la page d'accueil
+   InnovAction — JavaScript de la page d'accueil
    Chaque bloc est commenté pour faciliter l'apprentissage.
    ============================================================ */
 
