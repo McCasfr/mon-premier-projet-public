@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Premier projet public d'InnovAction sur GitHub : un site vitrine en HTML, CSS et JavaScript avec des mini-applications interactives." />
+  <title>InnovAction — Notre premier projet public</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>" />
+</head>
+<body>
+  <!-- ===== Barre de navigation ===== -->
+  <header class="header">
+    <nav class="nav container" aria-label="Navigation principale">
+      <a href="#" class="logo">🚀 InnovAction<span>.</span></a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#apropos">À propos</a></li>
+        <li><a href="#competences">Expertises</a></li>
+        <li><a href="#projets">Projets</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li>
+          <button class="theme-toggle" id="themeToggle" aria-label="Basculer entre le mode clair et le mode sombre" title="Mode sombre / clair">🌙</button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== Accueil / Hero ===== -->
+    <section class="hero container" id="accueil">
+      <p class="badge">✨ Notre premier dépôt public sur GitHub</p>
+      <h1>Bienvenue chez <span class="accent">InnovAction</span> 👋</h1>
+      <p class="hero-subtitle">
+        Nous concevons et construisons
+        <strong id="typedText" class="typed" aria-live="polite">des sites web modernes</strong><span class="cursor" aria-hidden="true">|</span>
+      </p>
+      <p class="hero-text">
+        Voici notre premier projet public ! Ce site est entièrement codé en
+        HTML, CSS et JavaScript — sans aucune librairie externe. Explorez nos
+        mini-applications interactives ci-dessous.
+      </p>
+      <div class="hero-actions">
+        <a href="#projets" class="btn btn-primary">Voir nos projets</a>
+        <a href="#contact" class="btn btn-outline">Nous contacter</a>
+      </div>
+
+      <div class="stats" role="list" aria-label="Le projet en chiffres">
+        <div class="stat" role="listitem">
+          <strong data-count="3">0</strong>
+          <span>mini-applications</span>
+        </div>
+        <div class="stat" role="listitem">
+          <strong data-count="100" data-suffix="%">0</strong>
+          <span>développé en interne (HTML/CSS/JS)</span>
+        </div>
+        <div class="stat" role="listitem">
+          <strong data-count="0">0</strong>
+          <span>dépendance externe</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== À propos ===== -->
+    <section class="section container reveal" id="apropos">
+      <h2 class="section-title">À propos de nous</h2>
+      <div class="about-grid">
+        <div class="about-card">
+          <h3>🏢 Qui sommes-nous ?</h3>
+          <p>
+            InnovAction est une jeune entreprise numérique basée au Bénin.
+            Nous développons des solutions web pas à pas et nous partageons nos
+            progrès en public sur GitHub. Ce dépôt est notre terrain d'innovation :
+            chaque fonctionnalité ajoutée est une nouvelle compétence acquise par l'équipe.
+          </p>
+        </div>
+        <div class="about-card">
+          <h3>🎯 Nos objectifs</h3>
+          <ul class="check-list">
+            <li>Maîtriser HTML, CSS et JavaScript</li>
+            <li>Publier un projet par mois sur GitHub</li>
+            <li>Apprendre Git et les bonnes pratiques</li>
+            <li>Construire des outils utiles pour nos clients et le quotidien</li>
+          </ul>
+        </div>
+        <div class="about-card">
+          <h3>📍 Infos pratiques</h3>
+          <ul class="info-list">
+            <li><span>Localisation</span> Cotonou, Bénin</li>
+            <li><span>Langues</span> Français</li>
+            <li><span>Disponibilité</span> Ouverts aux collaborations</li>
+            <li><span>GitHub</span> <a href="https://github.com/McCasfr/mon-premier-projet-public" target="_blank" rel="noopener">InnovAction/mon-premier-projet-public</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Compétences ===== -->
+    <section class="section container reveal" id="competences">
+      <h2 class="section-title">Nos expertises</h2>
+      <p class="section-intro">Les technologies que nous maîtrisons et que nous utilisons dans nos projets. Les barres s'animent quand vous arrivez sur la section&nbsp;!</p>
+
+      <div class="skills">
+        <div class="skill">
+          <div class="skill-head"><span>HTML5 — structure des pages</span><span>80%</span></div>
+          <div class="skill-bar"><span class="skill-fill" data-level="80"></span></div>
+        </div>
+        <div class="skill">
+          <div class="skill-head"><span>CSS3 — design &amp; responsive</span><span>70%</span></div>
+          <div class="skill-bar"><span class="skill-fill" data-level="70"></span></div>
+        </div>
+        <div class="skill">
+          <div class="skill-head"><span>JavaScript — interactivité</span><span>60%</span></div>
+          <div class="skill-bar"><span class="skill-fill" data-level="60"></span></div>
+        </div>
+        <div class="skill">
+          <div class="skill-head"><span>Git &amp; GitHub — versionnement</span><span>55%</span></div>
+          <div class="skill-bar"><span class="skill-fill" data-level="55"></span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Projets ===== -->
+    <section class="section container reveal" id="projets">
+      <h2 class="section-title">Nos projets</h2>
+      <p class="section-intro">Cliquez sur un projet pour l'essayer directement dans votre navigateur.</p>
+
+      <div class="filters" role="group" aria-label="Filtrer les projets">
+        <button class="filter-btn active" data-filter="tous">Tous</button>
+        <button class="filter-btn" data-filter="web">Site web</button>
+        <button class="filter-btn" data-filter="js">JavaScript</button>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card" data-category="web js">
+          <div class="project-icon" aria-hidden="true">🌐</div>
+          <h3>Notre site vitrine</h3>
+          <p>Le site que vous visitez : mode sombre, animations au défilement, design responsive et texte qui s'écrit tout seul.</p>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          <a href="#accueil" class="project-link">Vous y êtes déjà !</a>
+        </article>
+
+        <article class="project-card" data-category="js">
+          <div class="project-icon" aria-hidden="true">🧮</div>
+          <h3>Calculatrice</h3>
+          <p>Une calculatrice complète utilisable à la souris et au clavier, avec historique des calculs.</p>
+          <div class="tags"><span>JavaScript</span><span>Clavier</span></div>
+          <a href="calculatrice.html" class="project-link">Essayer la calculatrice →</a>
+        </article>
+
+        <article class="project-card" data-category="js">
+          <div class="project-icon" aria-hidden="true">✅</div>
+          <h3>Liste de tâches</h3>
+          <p>Ajoutez, cochez et organisez vos tâches. Elles sont sauvegardées automatiquement dans votre navigateur.</p>
+          <div class="tags"><span>JavaScript</span><span>localStorage</span></div>
+          <a href="taches.html" class="project-link">Ouvrir la liste de tâches →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== Parcours ===== -->
+    <section class="section container reveal" id="parcours">
+      <h2 class="section-title">Notre parcours</h2>
+      <ol class="timeline">
+        <li>
+          <span class="timeline-date">Étape 1</span>
+          <h3>Nos débuts sur GitHub</h3>
+          <p>Découverte de Git, des dépôts et du versionnement de code par notre équipe.</p>
+        </li>
+        <li>
+          <span class="timeline-date">Étape 2</span>
+          <h3>Premier dépôt public</h3>
+          <p>Publication de notre premier dépôt public, « mon-premier-projet-public », avec son README.</p>
+        </li>
+        <li>
+          <span class="timeline-date">Étape 3</span>
+          <h3>Premier site web</h3>
+          <p>Notre site vitrine : structure HTML, mise en forme CSS et interactivité JavaScript.</p>
+        </li>
+        <li>
+          <span class="timeline-date">Prochainement</span>
+          <h3>Aller plus loin</h3>
+          <p>Développer de nouveaux services, connecter des API et déployer nos solutions en ligne.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section class="section container reveal" id="contact">
+      <h2 class="section-title">Nous contacter</h2>
+      <p class="section-intro">Un projet, une question ou une idée de collaboration ? Écrivez-nous&nbsp;!</p>
+
+      <form class="contact-form" id="contactForm" novalidate>
+        <div class="form-row">
+          <label for="nom">Votre nom</label>
+          <input type="text" id="nom" name="nom" placeholder="Ex. : Aïcha Dupont" required />
+        </div>
+        <div class="form-row">
+          <label for="email">Votre e-mail</label>
+          <input type="email" id="email" name="email" placeholder="vous@exemple.com" required />
+        </div>
+        <div class="form-row">
+          <label for="message">Votre message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Bonjour, je voulais vous dire…" required></textarea>
+        </div>
+        <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+        <button type="submit" class="btn btn-primary">Envoyer le message</button>
+        <p class="form-note">ℹ️ Démonstration : le formulaire vérifie vos saisies mais n'envoie pas encore de vrai e-mail.</p>
+      </form>
+    </section>
+  </main>
+
+  <!-- ===== Pied de page ===== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="annee"></span> InnovAction — Notre premier projet public. Fait avec ❤️ au Bénin.</p>
+      <a href="https://github.com/McCasfr/mon-premier-projet-public" target="_blank" rel="noopener">Voir le code sur GitHub</a>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Retour en haut de page" title="Retour en haut">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>

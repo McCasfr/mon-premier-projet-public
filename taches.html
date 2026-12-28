@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Liste de tâches en JavaScript, sauvegardée automatiquement dans le navigateur (localStorage)." />
+  <title>Liste de tâches — InnovAction</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✅</text></svg>" />
+</head>
+<body>
+  <header class="header">
+    <nav class="nav container" aria-label="Navigation principale">
+      <a href="index.html" class="logo">🚀 InnovAction<span>.</span></a>
+      <ul class="nav-links" style="display:flex;">
+        <li><a href="index.html#projets">← Tous les projets</a></li>
+        <li><button class="theme-toggle" id="themeToggle" aria-label="Basculer entre le mode clair et le mode sombre">🌙</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container app-page">
+    <div class="app-header">
+      <h1>✅ Liste de tâches</h1>
+      <p>Vos tâches sont sauvegardées automatiquement dans ce navigateur — fermez la page et revenez, elles seront toujours là.</p>
+    </div>
+
+    <div class="todo">
+      <form class="todo-form" id="todoForm">
+        <label for="todoInput" class="sr-only" style="position:absolute;left:-9999px;">Nouvelle tâche</label>
+        <input type="text" id="todoInput" placeholder="Ex. : Terminer le chapitre JavaScript…" maxlength="120" autocomplete="off" />
+        <button type="submit" class="btn btn-primary btn-small">Ajouter</button>
+      </form>
+
+      <div class="todo-stats">
+        <span id="todoCount">0 tâche</span>
+        <span id="todoDone">0 terminée</span>
+      </div>
+
+      <div class="filters" role="group" aria-label="Filtrer les tâches" style="justify-content:flex-start;">
+        <button class="filter-btn todo-filter active" data-filter="toutes">Toutes</button>
+        <button class="filter-btn todo-filter" data-filter="actives">À faire</button>
+        <button class="filter-btn todo-filter" data-filter="terminees">Terminées</button>
+      </div>
+
+      <ul class="todo-list" id="todoList"></ul>
+      <p class="todo-empty" id="todoEmpty">🎉 Aucune tâche ici. Ajoutez-en une ci-dessus !</p>
+
+      <div class="todo-actions">
+        <button class="btn btn-outline btn-small" id="clearDone" type="button">Effacer les tâches terminées</button>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="annee"></span> InnovAction — Notre premier projet public.</p>
+      <a href="index.html">Retour à l'accueil</a>
+    </div>
+  </footer>
+
+  <script src="taches.js"></script>
+</body>
+</html>
