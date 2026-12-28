@@ -1,0 +1,43 @@
+# Déploiement automatique du site sur GitHub Pages
+# À chaque modification poussée, le site est republié à l'adresse :
+# https://mccasfr.github.io/mon-premier-projet-public/
+name: Déployer le site sur GitHub Pages
+
+on:
+  push:
+    branches:
+      - main
+      - arena/fb762abd-mon-premier-projet-public
+  workflow_dispatch: # permet aussi de lancer le déploiement manuellement depuis GitHub
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    name: Publier le site
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Récupérer le code
+        uses: actions/checkout@v4
+
+      - name: Configurer GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Préparer les fichiers du site
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "."
+
+      - name: Déployer sur GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
