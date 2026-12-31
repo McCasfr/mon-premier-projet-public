@@ -5,6 +5,16 @@ C'est le **site vitrine d'InnovAction, développé en HTML, CSS et JavaScript** 
 
 ## 🌐 Voir le site
 
+### 🚀 En ligne : **[mccasfr.github.io/mon-premier-projet-public](https://mccasfr.github.io/mon-premier-projet-public/)**
+
+Le site est publié gratuitement avec GitHub Pages et mis à jour automatiquement à chaque modification. Pages directes :
+
+- 🏠 Accueil : https://mccasfr.github.io/mon-premier-projet-public/
+- 🧮 Calculatrice : https://mccasfr.github.io/mon-premier-projet-public/calculatrice.html
+- ✅ Liste de tâches : https://mccasfr.github.io/mon-premier-projet-public/taches.html
+
+### 💻 En local
+
 Ouvrez simplement `index.html` dans un navigateur, ou lancez un petit serveur local :
 
 ```bash
@@ -30,6 +40,7 @@ python3 -m http.server 8000
 
 ```
 mon-premier-projet-public/
+├── .github/workflows/pages.yml  # Déploiement automatique sur GitHub Pages
 ├── index.html          # Page d'accueil (portfolio)
 ├── calculatrice.html   # Mini-application : calculatrice
 ├── taches.html         # Mini-application : liste de tâches
@@ -60,7 +71,7 @@ mon-premier-projet-public/
 - [x] Portfolio responsive avec mode sombre
 - [x] Calculatrice avec historique
 - [x] Liste de tâches avec sauvegarde locale
-- [ ] Publier le site en ligne (GitHub Pages)
+- [x] Publier le site en ligne (GitHub Pages) : https://mccasfr.github.io/mon-premier-projet-public/
 - [ ] Connecter le formulaire à un vrai service d'envoi
 - [ ] Ajouter un troisième mini-projet (jeu ou quiz)
 
